@@ -11,12 +11,12 @@ The website provides visitors with an overview of Hôtel Mounia, lets them explo
 - Hotel homepage with visual presentation and featured content
 - Hotel information and introduction page
 - Rooms and suites listing, including:
-  - Single Room
-  - Double or Twin Room
-  - Triple Room
-  - Junior Suite
-  - Senior Suite
-  - Deluxe Suite
+    - Single Room
+    - Double or Twin Room
+    - Triple Room
+    - Junior Suite
+    - Senior Suite
+    - Deluxe Suite
 - Services page highlighting wellness and hammam, restaurant, evening venues, and practical hotel amenities
 - Contact page with validated contact form
 - Contact messages stored in the database
@@ -26,14 +26,13 @@ The website provides visitors with an overview of Hôtel Mounia, lets them explo
 
 ## Pages
 
-| Route | Page |
-|---|---|
-| `/` | Home |
-| `/rooms` | Rooms & Suites |
-| `/services` | Services |
-| `/hotel` | About the Hotel |
-| `/contact` | Contact form |
-
+| Route       | Page            |
+| ----------- | --------------- |
+| `/`         | Home            |
+| `/rooms`    | Rooms & Suites  |
+| `/services` | Services        |
+| `/hotel`    | About the Hotel |
+| `/contact`  | Contact form    |
 
 ## Tech Stack
 
@@ -116,3 +115,25 @@ The site supports local hotel and room images in the public images directories, 
 ## License
 
 This project is provided for portfolio and demonstration purposes. Add a license file if you intend to distribute it under a specific open-source license.
+
+## 🖥️ Aperçu du projet
+
+### Page d'accueil
+
+![Homepage](screenshots/home.png)
+
+### Services
+
+![Services](screenshots/services.png)
+
+### Galerie
+
+![Contact](screenshots/contact.png)
+
+### l'hotel
+
+![Hotel](screenshots/hotel.png)
+
+### Chambre
+
+![Chambre](screenshots/chambre.png)
